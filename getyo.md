@@ -94,7 +94,7 @@ flowchart TD
 
 <sub>Today's hours are read from the database the staff panel writes to, so a holiday closing is one admin edit rather than a deploy.</sub>
 
-**Some of the work was not code.** I produced the printed designs used in the shop, ran the social accounts for a period, and shot and edited the video. The person deciding where the menu lives was also the person keeping the shop's public face consistent, which is part of why it ended up living in one place.
+**Some of the work was not code.** I produced the printed designs used in the shop and ran the social accounts for a period. The person deciding where the menu lives was also the person keeping the shop's public face consistent, which is part of why it ended up living in one place.
 
 ## Stack
 
